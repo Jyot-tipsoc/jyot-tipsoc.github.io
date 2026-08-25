@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jyotsana — AI-assisted cybersecurity</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+<meta name="description" content="Jyotsana turns AI-assisted analysis into security findings you can act on. AI Fluency internship portfolio, in progress.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jyotsana — AI-assisted cybersecurity">
+<meta property="og:description" content="I turn AI-assisted analysis into security findings you can act on. AI Fluency internship portfolio, in progress.">
+<meta property="og:url" content="https://jyot-tipsoc.github.io/">
+<meta property="og:image" content="https://jyot-tipsoc.github.io/social-preview.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jyotsana — AI-assisted cybersecurity">
+<meta name="twitter:description" content="I turn AI-assisted analysis into security findings you can act on.">
+<meta name="twitter:image" content="https://jyot-tipsoc.github.io/social-preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --main:#2563EB;
+    --text:#111827;
+    --bg:#F8FAFC;
+    --accent:#06B6D4;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+  }
+  .wrap{
+    max-width:720px;
+    margin:0 auto;
+    padding:64px 24px 80px;
+  }
+
+  /* header / hero */
+  header{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:36px;
+  }
+  .mark{flex-shrink:0;}
+  .name{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:26px;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .role{
+    font-size:14px;
+    color:var(--muted);
+    margin:2px 0 0;
+  }
+
+  h1.claim{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:clamp(24px,4.5vw,32px);
+    line-height:1.25;
+    margin:0 0 20px;
+    letter-spacing:-0.01em;
+  }
+  .claim span{color:var(--main);}
+
+  p.lede{
+    font-size:16px;
+    color:#334155;
+    margin:0 0 32px;
+    max-width:60ch;
+  }
+
+  /* links row */
+  .links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:56px;
+  }
+  .link-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 16px;
+    border-radius:8px;
+    border:1px solid var(--line);
+    background:var(--card);
+    color:var(--text);
+    text-decoration:none;
+    font-size:14px;
+    font-weight:500;
+    transition:border-color .15s ease;
+  }
+  .link-btn:hover{border-color:var(--main);}
+  .link-btn.primary{
+    background:var(--main);
+    color:#fff;
+    border-color:var(--main);
+  }
+  .link-btn.disabled{
+    color:#5B6675;
+    cursor:default;
+    background:#F1F5F9;
+  }
+  .link-btn.disabled:hover{border-color:var(--line);}
+  .link-btn svg{width:16px;height:16px;flex-shrink:0;}
+
+  /* sections */
+  section{margin-bottom:48px;}
+  h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:18px;
+    margin:0 0 14px;
+  }
+  .about p{
+    font-size:15px;
+    color:#334155;
+    margin:0 0 12px;
+    max-width:62ch;
+  }
+
+  .coming-soon{
+    border:1px dashed var(--line);
+    border-radius:10px;
+    padding:28px 24px;
+    background:var(--card);
+  }
+  .coming-soon p{
+    font-size:14px;
+    color:var(--muted);
+    margin:0;
+  }
+  .status-dot{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:13px;
+    color:var(--main);
+    font-weight:500;
+    margin-bottom:10px;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+
+  /* case study */
+  .case-study{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:28px 24px;
+  }
+  .case-study h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:20px;
+    margin:0 0 16px;
+  }
+  .case-study .beat{margin-bottom:22px;}
+  .case-study .beat:last-child{margin-bottom:0;}
+  .case-study .beat-label{
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--main);
+    font-weight:600;
+    margin:0 0 8px;
+  }
+  .case-study .beat p{
+    font-size:14.5px;
+    color:#334155;
+    margin:0;
+    max-width:64ch;
+  }
+
+  /* contact form */
+  .contact-form{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:28px 24px;
+  }
+  .field{margin-bottom:16px;}
+  .field:last-of-type{margin-bottom:0;}
+  label{
+    display:block;
+    font-size:13px;
+    font-weight:500;
+    color:var(--text);
+    margin-bottom:6px;
+  }
+  input[type="text"], input[type="email"], textarea{
+    width:100%;
+    padding:13px 12px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    color:var(--text);
+    background:var(--bg);
+  }
+  input[type="text"]:focus, input[type="email"]:focus, textarea:focus{
+    outline:none;
+    border-color:var(--main);
+  }
+  textarea{resize:vertical;min-height:96px;}
+  .submit-btn{
+    background:var(--main);
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    padding:15px 22px;
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    font-weight:500;
+    cursor:pointer;
+    margin-top:6px;
+    line-height:1;
+  }
+  .submit-btn:hover{background:#1d4ed8;}
+  .submit-btn:disabled{background:var(--muted);cursor:default;}
+  .form-status{
+    font-size:13px;
+    margin-top:12px;
+    display:none;
+  }
+  .form-status.success{display:block;color:#15803d;}
+  .form-status.error{display:block;color:#B91C1C;}
+  .fallback-email{
+    font-size:13px;
+    color:var(--muted);
+    margin-top:14px;
+  }
+  .fallback-email a{
+    color:var(--main);
+    display:inline-block;
+    padding:16px 4px;
+    margin:-16px -4px;
+    line-height:1;
+  }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding-top:24px;
+    font-size:13px;
+    color:var(--muted);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  @media (max-width:520px){
+    .wrap{padding:40px 20px 56px;}
+    header{gap:14px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="mark" width="48" height="48" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JD monogram">
+      <polygon points="36,3 65,19.5 65,52.5 36,69 7,52.5 7,19.5" fill="#2563EB"/>
+      <polygon points="36,3 65,19.5 65,52.5 36,69 7,52.5 7,19.5" fill="none" stroke="#06B6D4" stroke-width="1.5"/>
+      <text x="36" y="44" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#F8FAFC">JD</text>
+    </svg>
+    <div>
+      <p class="name">Jyotsana</p>
+      <p class="role">AI Fluency Intern — AI-assisted cybersecurity</p>
+    </div>
+  </header>
+
+  <h1 class="claim">I turn <span>AI-assisted analysis</span> into security findings you can act on.</h1>
+  <p class="lede">I'm building a portfolio that shows how I use AI tools to work through real cybersecurity problems and turn technical findings into clear, practical security insight — not just listing AI and cybersecurity as skills on a CV.</p>
+
+  <div class="links">
+    <a class="link-btn primary" href="#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      Contact me
+    </a>
+    <a class="link-btn" href="https://www.linkedin.com/in/jyotsana-desai-849094382/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9v12M10 13a4 4 0 0 1 8 0v8"/></svg>
+      LinkedIn
+    </a>
+    <a class="link-btn" href="https://github.com/Jyot-tipsoc" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+      GitHub
+    </a>
+    <span class="link-btn disabled" title="Resume PDF not hosted yet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+      Résumé — coming soon
+    </span>
+  </div>
+
+  <section class="about">
+    <h2>What I'm building</h2>
+    <p>This site is my portfolio for the AI Fluency internship, built page by page across an eight-week track: an identity and content plan, a sitemap, framed case studies, and a live site — each piece built and documented as I go.</p>
+    <p>The first case study covers building this portfolio itself: the claim, the identity kit, the sitemap, and the decisions behind them, using AI as a thinking partner while keeping the calls mine.</p>
+  </section>
+
+  <section>
+    <h2>Case studies</h2>
+    <div class="case-study">
+      <h3>Building the AI-assisted cybersecurity portfolio</h3>
+
+      <div class="beat">
+        <p class="beat-label">The problem</p>
+        <p>I had skills, projects, certifications, and AI learning experience, but no clear way to present them together. I also didn't know how to show that I could use AI practically for cybersecurity work, instead of just listing "AI" and "cybersecurity" as skills on a CV.</p>
+      </div>
+
+      <div class="beat">
+        <p class="beat-label">What I did (and decided)</p>
+        <p>I considered positioning myself broadly as a cybersecurity candidate, but chose a narrower claim instead: that I can use AI tools to analyze cybersecurity problems and turn technical findings into clear, practical security insights. That fits both my cybersecurity background and my AI Fluency internship, and it's specific enough to actually prove.</p>
+        <p>I defined the audience as an AI-focused hiring manager or cybersecurity team lead, and picked one action: get them to contact me for an interview. I set a simple visual identity — Space Grotesk and Inter, a blue and cyan technical palette, a JD monogram — then mapped the site to four sections, cutting anything that didn't move someone toward that one action.</p>
+        <p>AI helped me generate options, challenge my thinking, and pressure-test the sitemap against the claim. But the claim, the audience, the visual direction, and the final structure were my calls. The pressure-test also surfaced a decision I hadn't made yet: my case studies need to show the AI-assisted process itself — what I asked, what the AI produced, what I checked or changed — not just the finished result.</p>
+      </div>
+
+      <div class="beat">
+        <p class="beat-label">What came of it</p>
+        <p>The identity kit and sitemap are finalized, and this site is live and being built out week by week. What's changed is the direction: I now have a specific claim, a defined audience and CTA, and a visual identity that stays consistent across the site. The pressure-test also gave me a concrete requirement for every case study I build next — show the AI-assisted process, not just the output.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Get in touch</h2>
+    <div class="contact-form">
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="b26db833-0f52-458a-8637-fa51d10c8df5">
+        <input type="hidden" name="subject" value="New message from portfolio site">
+        <input type="hidden" name="redirect" value="https://jyot-tipsoc.github.io/#contact">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+      <p class="fallback-email">Prefer email directly? <a href="mailto:vd6138374@gmail.com">vd6138374@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Jyotsana</span>
+    <span>Built for the FlyRank AI Fluency internship</span>
+  </footer>
+
+</div>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+  const submitBtn = form.querySelector('.submit-btn');
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+    status.className = 'form-status';
+    status.textContent = '';
+
+    const formData = new FormData(form);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: formData
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        status.textContent = "Sent — thanks, I'll get back to you soon.";
+        status.className = 'form-status success';
+        form.reset();
+      } else {
+        status.textContent = 'Something went wrong. Please try the email link below instead.';
+        status.className = 'form-status error';
+      }
+    } catch (err) {
+      status.textContent = 'Something went wrong. Please try the email link below instead.';
+      status.className = 'form-status error';
+    }
+
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Send message';
+  });
+</script>
+
+<!-- Cloudflare Web Analytics — replace YOUR_TOKEN_HERE with your real token from the Cloudflare dashboard -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_TOKEN_HERE"}'></script>
+
+</body>
+</html>
